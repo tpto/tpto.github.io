@@ -546,7 +546,8 @@ a { color: inherit; }
 
 /* 归档：年份与日期列左缘对齐，日期 → 标题两栏之间留白，不加竖线 */
 .year { margin-top: 52px; }
-.year:first-of-type { margin-top: 0; padding-top: 14px; }
+/* 首个年份与首页首篇列表标题对齐（main 顶部 34 + 此处 30 = 首页 item 顶部 30 + 主区 34） */
+.year:first-of-type { margin-top: 0; padding-top: 30px; }
 
 .year-label {
   margin: 0;
@@ -903,6 +904,8 @@ figure.highlight .strong { font-weight: 600; }
 }
 .post-nav-link:hover .post-nav-title { text-decoration: underline; text-underline-offset: 4px; }
 
+/* 关于等独立页面：首段内容与首页首篇列表标题对齐（main 顶部 34 + 此处 30 = 首页每项上内边距 30 + 主区 34） */
+.post.is-page { padding-top: 30px; }
 .post.is-page .post-head { margin-bottom: 30px; }
 
 /* ============================== Footer ============================== */
@@ -953,6 +956,8 @@ figure.highlight .strong { font-weight: 600; }
 
   .page-title { font-size: 24px; }
   .year { margin-top: 40px; }
+  .year:first-of-type { padding-top: 24px; }
+  .post.is-page { padding-top: 24px; }
   .year-label { font-size: 18px; gap: 16px; }
   .rows { padding-left: 0; }
   .row { grid-template-columns: 48px 1fr; column-gap: 14px; padding: 13px 0; }
