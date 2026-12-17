@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>云歌</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <id>http://example.com/</id>
+  <link href="http://example.com/" rel="alternate"/>
+  <link href="http://example.com/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, 云歌</rights>
+  <subtitle>写代码，也写点别的</subtitle>
+  <title>旧梦</title>
+  <updated>2020-09-28T14:46:49.000Z</updated>
+  <entry>
+    <author>
+      <name>云歌</name>
+    </author>
+    <category term="杂记" scheme="http://example.com/categories/%E6%9D%82%E8%AE%B0/"/>
+    <category term="诗" scheme="http://example.com/tags/%E8%AF%97/"/>
+    <content>
+      <![CDATA[<p>多少恨，昨夜梦魂中。还似旧时游上苑，车如流水马如龙。花月正春风。</p>]]>
+    </content>
+    <id>http://example.com/2020/09/28/%E6%9D%82%E8%AE%B0/2020-09-28-%E6%9C%9B%E6%B1%9F%E5%8D%97/</id>
+    <link href="http://example.com/2020/09/28/%E6%9D%82%E8%AE%B0/2020-09-28-%E6%9C%9B%E6%B1%9F%E5%8D%97/"/>
+    <published>2020-09-28T14:46:49.000Z</published>
+    <summary>
+      <![CDATA[<p>多少恨，昨夜梦魂中。还似旧时游上苑，车如流水马如龙。花月正春风。</p>]]>
+    </summary>
+    <title>望江南·李煜</title>
+    <updated>2020-09-28T14:46:49.000Z</updated>
+  </entry>
+</feed>
